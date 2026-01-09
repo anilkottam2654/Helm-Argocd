@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  nginx-app:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-01-08T13:31:19.779288349-08:00"
+    description: A Helm chart for Kubernetes
+    digest: 25ae386647a0c67ff5b429b5f8e29c1a6a0b5085855f5482bfdd07d6189d6d0b
+    name: nginx-app
+    type: application
+    urls:
+    - https://anilkottam2654.github.io/Helm-Argocd/nginx-app-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-01-08T13:31:19.773566632-08:00"
